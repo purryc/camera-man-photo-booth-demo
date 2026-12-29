@@ -2,7 +2,7 @@
 
 [互动分镜](https://purryc.github.io/camera-man-photo-booth-demo/) · [动作与表情](https://purryc.github.io/camera-man-photo-booth-demo/?motion=greet) · [参考链接](https://purryc.github.io/camera-man-photo-booth-demo/?references=1) · [English](https://purryc.github.io/camera-man-photo-booth-demo/?lang=en)
 
-切换单人或多人，查看同一步骤的插画与 3D 场景。右上角「动作与表情」可单独预览机身动作和屏幕表情。
+单人、多人和亲子共用插画与 3D 场景。默认演示全身、半身、特写三轮拍摄。右上角「动作与表情」内的[机位](https://purryc.github.io/camera-man-photo-booth-demo/?motion=station)提供独立取景模拟。黄点切换迎宾、回看、共享，九个蓝点分别可选仰拍、平视、俯拍。回看时可以只重拍一张。取图页可放大三对主照和花絮、看整组海报或播放 15 秒短片。取图码仅用于分镜演示。
 
 | 下载 | 内容 |
 | --- | --- |
