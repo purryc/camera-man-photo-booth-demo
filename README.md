@@ -1,6 +1,6 @@
 # Camera Man Photo Booth
 
-[互动分镜](https://purryc.github.io/camera-man-photo-booth-demo/) · [动作与表情](https://purryc.github.io/camera-man-photo-booth-demo/?motion=greet) · [English](https://purryc.github.io/camera-man-photo-booth-demo/?lang=en)
+[互动分镜](https://purryc.github.io/camera-man-photo-booth-demo/) · [动作与表情](https://purryc.github.io/camera-man-photo-booth-demo/?motion=greet) · [参考视频](https://purryc.github.io/camera-man-photo-booth-demo/?references=1) · [English](https://purryc.github.io/camera-man-photo-booth-demo/?lang=en)
 
 切换单人或多人，查看同一步骤的插画与 3D 场景。右上角「动作与表情」可单独预览机身动作和屏幕表情。
 
